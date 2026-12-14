@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153e2b">
+  <meta name="description" content="A responsive USDA homepage prototype inspired by the official U.S. Department of Agriculture website.">
+  <title>U.S. Department of Agriculture | USDA</title>
+  <link rel="preconnect" href="https://www.usda.gov">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="utility-bar">
+    <div class="shell utility-inner">
+      <span>An official website of the United States government</span>
+      <a href="https://www.usa.gov/">Here’s how you know <span aria-hidden="true">⌄</span></a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="shell masthead">
+      <a class="brand" href="#top" aria-label="USDA home"><img src="https://www.usda.gov/themes/custom/usda_uswds/img/usda-symbol.svg" alt=""><span>U.S. Department<br>of Agriculture</span></a>
+      <div class="header-actions"><a class="header-link" href="https://www.usda.gov/about-usda">About USDA</a>
+        <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel"><span aria-hidden="true">⌕</span><span>Search</span></button>
+      </div>
+    </div>
+    <div class="shell search-panel" id="search-panel" hidden>
+      <form action="https://www.usda.gov/search" method="get">
+        <label for="site-search">Search USDA.gov</label>
+        <div class="search-row">
+          <input id="site-search" name="search" type="search" placeholder="Search USDA.gov">
+          <button class="button button-green" type="submit">Search <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </div>
+    <div class="nav-wrap">
+      <div class="shell">
+        <button class="mobile-menu" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true">☰</span> Explore USDA
+        </button>
+        <nav id="primary-nav" aria-label="Main navigation">
+          <a class="nav-home" href="#top" aria-label="Home">Home</a>
+          <details class="nav-item">
+            <summary>Food</summary>
+            <div class="mega">
+              <div>
+                <span class="eyebrow">Food</span>
+                <h2>Food for every community</h2>
+                <p>Food safety, nutrition guidance and assistance programs.</p>
+                <a class="text-link" href="https://www.usda.gov/about-food">Explore food resources <span>→</span></a>
+              </div>
+              <ul>
+                <li><a href="https://www.fsis.usda.gov/food-safety">Food safety</a></li>
+                <li><a href="https://www.fns.usda.gov/snap">Food assistance programs</a></li>
+                <li><a href="https://www.usda.gov/topics/nutrition">Nutrition and health</a></li>
+              </ul>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary>Farming &amp; ranching</summary>
+            <div class="mega">
+              <div>
+                <span class="eyebrow">Farming &amp; ranching</span>
+                <h2>Tools for America’s producers</h2>
+                <p>Support, information and services for farmers and ranchers.</p>
+                <a class="text-link" href="https://www.usda.gov/topics/farming">Explore producer resources <span>→</span></a>
+              </div>
+              <ul>
+                <li><a href="https://www.farmers.gov/">Farmers.gov</a></li>
+                <li><a href="https://www.usda.gov/topics/farming/grants-and-loans">Loans and grants</a></li>
+                <li><a href="https://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/index">Disaster assistance</a></li>
+              </ul>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary>Forestry</summary>
+            <div class="mega">
+              <div>
+                <span class="eyebrow">Forestry</span>
+                <h2>Care for our forests</h2>
+                <p>Explore forest research, recreation and landowner assistance.</p>
+                <a class="text-link" href="https://www.usda.gov/topics/forestry">Explore forestry <span>→</span></a>
+              </div>
+              <ul>
+                <li><a href="https://www.fs.usda.gov/">Forest Service</a></li>
+                <li><a href="https://www.usda.gov/topics/forestry/disaster-resource-center">Disaster resources</a></li>
+                <li><a href="https://www.usda.gov/topics/forestry/forest-recreation">Forest recreation</a></li>
+              </ul>
+
+      <a class="nav-link" href="https://www.usda.gov/topics/sustainability">Sustainability</a><a class="nav-link" href="https://www.usda.gov/topics/trade">Trade &amp; markets</a><a class="nav-link" href="https://www.usda.gov/about-usda">About</a>
+    </nav></div></div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top"><div class="hero-image" role="img" aria-label="Sunlit rows of crops growing on an American farm"></div><div class="hero-shade"></div><div class="shell hero-content"><span class="eyebrow light">United States Department of Agriculture</span><h1>Growing a stronger<br>America, together.</h1><p>Supporting farmers and ranchers. Strengthening rural communities. Keeping America’s food safe.</p><a class="button button-white" href="https://www.usda.gov/topics">Explore USDA <span aria-hidden="true">→</span></a></div><a class="hero-caption" href="https://www.usda.gov/">Serving people across America <span aria-hidden="true">↗</span></a></section>
+    <section class="quick-section shell" aria-labelledby="quick-title"><div class="section-heading"><div><span class="eyebrow">How can we help?</span><h2 id="quick-title">Find what you need</h2></div><p>Start with a topic to find services, information and support from USDA.</p></div><div class="quick-grid">
+      <a class="quick-card" href="https://www.farmers.gov/"><span class="quick-icon" aria-hidden="true">♧</span><span><strong>Farmers &amp; ranchers</strong>
+        <small>Programs, loans, conservation and disaster assistance</small>
+      </span></a>
+      <a class="quick-card" href="https://www.fns.usda.gov/food-assistance"><span class="quick-icon" aria-hidden="true">✳</span><span><strong>Food &amp; nutrition</strong>
+        <small>Food assistance, nutrition and healthy communities</small>
+      </span></a>
+      <a class="quick-card" href="https://www.fs.usda.gov/"><span class="quick-icon" aria-hidden="true">♧</span><span><strong>Forests &amp; public lands</strong>
+        <small>Research, recreation and land stewardship</small>
+      </span></a>
+      <a class="quick-card" href="https://www.usda.gov/about-usda/careers"><span class="quick-icon" aria-hidden="true">☆</span><span><strong>Careers at USDA</strong>
+        <small>Build a career serving the American people</small>
+      </span></a>
+    </div></section>
+    <section class="impact"><div class="shell impact-layout"><div class="impact-intro"><span class="eyebrow light">Our work</span><h2>Backing the people<br>who feed and serve<br>our nation.</h2><p>USDA works across the country to support agriculture, strengthen rural economies and care for our natural resources.</p><a class="text-link light-link" href="https://www.usda.gov/about-usda">Learn about USDA <span>→</span></a></div><div class="impact-stats"><article><span class="stat-mark">01</span><h3>Farm and food</h3><p>Helping producers thrive and protecting the safety of the food supply.</p><a href="https://www.usda.gov/topics/farming">Explore programs <span>→</span></a></article><article><span class="stat-mark">02</span><h3>Rural communities</h3><p>Expanding opportunity, infrastructure and essential services in rural America.</p><a href="https://www.rd.usda.gov/">Explore rural development <span>→</span></a></article><article><span class="stat-mark">03</span><h3>Land and water</h3><p>Advancing conservation and the responsible stewardship of public lands.</p><a href="https://www.usda.gov/topics/sustainability">Explore sustainability <span>→</span></a></article></div></div></section>
+    <section class="resources shell"><div class="section-heading"><div><span class="eyebrow">Resources</span><h2>Here when you need us</h2></div><a class="text-link" href="https://www.usda.gov/topics">View all topics <span>→</span></a></div><div class="resource-grid"><a class="resource-card resource-photo" href="https://www.usda.gov/topics/disaster-resource-center"><div class="resource-photo-bg"></div><span class="resource-label">For producers</span><h3>When disaster strikes, find support.</h3><span class="resource-cta">Explore disaster assistance <b>→</b></span></a><a class="resource-card" href="https://www.fsis.usda.gov/recalls"><span class="resource-label">Food safety</span><span class="resource-symbol" aria-hidden="true">✳</span><h3>Stay informed about recalls and food safety.</h3><span class="resource-cta">Check recalls <b>→</b></span></a><a class="resource-card" href="https://www.usda.gov/topics/rural"><span class="resource-label">Rural America</span><span class="resource-symbol" aria-hidden="true">⌂</span><h3>Investing in rural places and possibility.</h3><span class="resource-cta">Find rural resources <b>→</b></span></a></div></section>
+    <section class="news"><div class="shell"><div class="section-heading"><div><span class="eyebrow">From USDA</span><h2>News &amp; updates</h2></div><a class="text-link" href="https://www.usda.gov/about-usda/news">All news <span>→</span></a></div><div class="news-grid"><a class="news-feature" href="https://www.usda.gov/about-usda/news"><img src="https://www.usda.gov/sites/default/files/styles/trending_card_768x603/public/rollins-jbs-release-120926.jpg?itok=ZVNFKyTh" alt="USDA Secretary speaking at a press conference"><div><span class="news-type">Press release · December 9, 2026</span><h3>Secretary Rollins Announces Compliance Review of JBS and National Beef</h3><span class="news-cta">Read the press release <b>→</b></span></div></a><div class="news-list"><a href="https://www.usda.gov/about-usda/news"><span class="news-type">Press release · December 5, 2026</span><h3>What They Are Saying About USDA’s Healthy School Lunches Proposed Rule</h3><span class="news-cta">Read the press release <b>→</b></span></a><a href="https://www.usda.gov/about-usda/news"><span class="news-type">Press release · December 3, 2026</span><h3>USDA names Buchanan Chief of the U.S. Forest Service</h3><span class="news-cta">Read the press release <b>→</b></span></a><a href="https://www.usda.gov/about-usda/news"><span class="news-type">Press release · December 2, 2026</span><h3>USDA and HHS advance proposed school lunch reforms</h3><span class="news-cta">Read the press release <b>→</b></span></a></div></div></div></section>
+    <section class="contact-band"><div class="shell contact-inner"><div><span class="eyebrow light">We’re here to help</span><h2>Looking for something specific?</h2><p>Find a USDA agency, service, or contact for your question.</p></div><a class="button button-white" href="https://www.usda.gov/about-usda/contact-us">Contact USDA <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer><div class="shell footer-main"><a class="brand footer-brand" href="#top"><img src="https://www.usda.gov/themes/custom/usda_uswds/img/usda-symbol.svg" alt=""><span>U.S. Department<br>of Agriculture</span></a><div class="footer-column"><h2>Explore</h2><a href="https://www.usda.gov/topics/food-and-nutrition">Food &amp; nutrition</a><a href="https://www.usda.gov/topics/farming">Farming &amp; ranching</a><a href="https://www.usda.gov/topics/forestry">Forestry</a><a href="https://www.usda.gov/topics/sustainability">Sustainability</a></div><div class="footer-column"><h2>About</h2><a href="https://www.usda.gov/about-usda">About USDA</a><a href="https://www.usda.gov/about-usda/our-agency">Our agencies</a><a href="https://www.usda.gov/about-usda/careers">Careers</a><a href="https://www.usda.gov/about-usda/contact-us">Contact us</a></div><div class="footer-column"><h2>Stay connected</h2><a href="https://www.usda.gov/about-usda/news">News &amp; updates</a><a href="https://www.usda.gov/">Facebook <span aria-hidden="true">↗</span></a><a href="https://www.usda.gov/">Instagram <span aria-hidden="true">↗</span></a></div></div><div class="footer-bottom"><div class="shell footer-bottom-inner"><span>U.S. Department of Agriculture</span><div><a href="https://www.usda.gov/policies-and-links">Policies &amp; links</a><a href="https://www.usda.gov/accessibility-statement">Accessibility</a><a href="https://www.usda.gov/privacy-policy">Privacy</a></div></div></div></footer>
+</body>
+</html>
